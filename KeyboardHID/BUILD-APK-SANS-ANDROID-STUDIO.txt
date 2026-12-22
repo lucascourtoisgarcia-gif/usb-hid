@@ -1,0 +1,15 @@
+COMPILER L'APK SANS INSTALLER ANDROID STUDIO
+
+Cette archive contient un workflow GitHub Actions qui compile l'APK dans le cloud.
+
+1. Crée un dépôt GitHub vide.
+2. Décompresse cette archive sur ton PC.
+3. Envoie tout le contenu du dossier KeyboardHID dans le dépôt (bouton Add file > Upload files).
+4. Ouvre l'onglet Actions du dépôt.
+5. Ouvre "Build Android APK" puis attends la fin du workflow.
+6. Dans le résultat du workflow, télécharge l'artifact "KeyboardHID-debug-apk".
+7. Décompresse l'artifact : il contient app-debug.apk.
+8. Envoie app-debug.apk sur ton Xiaomi et installe-le.
+
+Tu n'as pas besoin d'installer Android Studio ni le SDK Android.
+Le dépôt GitHub doit être public ou autoriser Actions selon les réglages de ton compte.
